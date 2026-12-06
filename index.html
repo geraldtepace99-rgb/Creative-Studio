@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creative Studio - Basic Web Design</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header & Nav -->
+    <header class="header">
+        <nav class="nav">
+            <div class="logo">
+                <h2><i class="fas fa-palette"></i> Creative Studio</h2>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark theme" title="Switch theme">
+                <span id="theme-icon" aria-hidden="true">☀</span>
+            </button>
+            <div class="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Welcome to Creative Studio</h1>
+            <p class="hero-desc">We build immersive environments with striking visuals and structural clarity.</p>
+            <button class="cta-btn">Get Started</button>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2>About Us</h2>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p>At our core, we believe that a well-designed room is more than just a collection of furniture it is a finely tuned environment. Much like a perfectly executed blueprint, our work balances <strong>bold aesthetics</strong>  with <strong>functional clarity</strong>. We don't just decorate; we engineer atmospheres that feel as seamless as they look.</p>
+                </div>
+                <div class="stats">
+                    <div class="stat">
+                        <h3>50+</h3>
+                        <p>Projects</p>
+                    </div>
+                    <div class="stat">
+                        <h3>99.9%</h3>
+                        <p>Satisfaction</p>
+                    </div>
+                    <div class="stat">
+                        <h3>0+</h3>
+                        <p>Years Exp</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2>Our Services</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <i class="fas fa-paint-brush"></i>
+                    <h3>Development</h3>
+                    <p>Beautiful, responsive designs tailored to your brand.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fa-solid fa-lightbulb"></i>
+                    <h3>Interior Design</h3>
+                    <p>Clean, efficient Interior that performs flawlessly.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fa-solid fa-sliders"></i>
+                    <h3>Costumer Design</h3>
+                    <p>Make your own design.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+    <div class="container">
+        <h2>Let's Try Together</h2>
+        <h2>CONTACT</h2>
+        <form class="contact-form" action="register.php" method="post">
+            <input type="text" name="name" placeholder="Your Name" required maxlength="100" autocomplete="name">
+            <input type="email" name="email" placeholder="Your Email" required maxlength="254" autocomplete="email">
+            
+            <div class="password-wrapper">
+                <input type="password" id="pwd" name="password" placeholder="Create a Password" required minlength="8" maxlength="72" autocomplete="new-password">
+                <button type="button" class="toggle-password" aria-label="Show password" aria-pressed="false">Show</button>
+            </div>
+
+            <textarea name="message" placeholder="Optional message" maxlength="5000"></textarea>
+            <p class="form-status" role="status" aria-live="polite"></p>
+            <button type="submit">Create Account</button>
+        </form>
+    </div>
+</section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Creative Studio. All rights reserved. | Design your life</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
