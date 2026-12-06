@@ -1,0 +1,8 @@
+script/
+├── web/              ← served by Apache (localhost/script/web/)
+│   ├── index.html
+│   ├── style.css
+│   ├── script.js
+│   └── register.php
+└── private/          ← not web-accessible
+    └── database.php
